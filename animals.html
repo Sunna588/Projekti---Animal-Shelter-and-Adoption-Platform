@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Animals</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <h2>🐾 Animal Shelter</h2>
+    <div>
+        <a href="index.html">Home</a>
+        <a href="animals.html">Animals</a>
+    </div>
+</nav>
+
+<div class="container">
+    <h1>Available Animals</h1>
+
+    <input type="text" id="search" placeholder="Search..." onkeyup="searchAnimals()">
+
+    <select id="filter" onchange="filterAnimals()">
+        <option value="all">All</option>
+        <option value="Dog">Dogs</option>
+        <option value="Cat">Cats</option>
+    </select>
+
+    <div id="animals"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
